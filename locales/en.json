@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Local Stock · No MOQ · Fast Delivery",
+    "title": "Tech Products,\nReady to Ship Today",
+    "subtitle": "Samoon Technology supplies printers, scanners, and POS systems directly from our Kabul warehouse. No supply chain delays, no minimum order quantity.",
+    "cta": "Browse Products",
+    "ctaSecondary": "Request a Quote"
+  },
+  "trust": {
+    "localStock": "Local Stock",
+    "localStockDesc": "All products warehoused in Kabul — ready for same-day dispatch.",
+    "noMoq": "No MOQ",
+    "noMoqDesc": "Order 1 unit or 1,000. We serve businesses of every size.",
+    "fastDelivery": "Fast Delivery",
+    "fastDeliveryDesc": "Next-day delivery across major Afghan cities.",
+    "warranty": "Warranty & Support",
+    "warrantyDesc": "12-month warranty with local technical support."
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Business-grade technology, locally available.",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "unitsLeft": "units left",
+    "viewDetails": "View Details",
+    "from": "From"
+  },
+  "product": {
+    "specifications": "Specifications",
+    "specSheet": "View Spec Sheet",
+    "tutorial": "Product Tutorial",
+    "inquire": "Inquire About This Product",
+    "availability": "Availability",
+    "stockCount": "units in stock",
+    "gallery": "Gallery"
+  },
+  "inquiry": {
+    "title": "Send an Inquiry",
+    "name": "Full Name",
+    "company": "Company Name",
+    "email": "Email Address",
+    "quantity": "Quantity Needed",
+    "message": "Additional Notes (optional)",
+    "submit": "Send Inquiry",
+    "submitting": "Sending...",
+    "success": "Thank you! We'll get back to you within 24 hours.",
+    "error": "Something went wrong. Please try again or email us directly."
+  },
+  "footer": {
+    "tagline": "Your trusted local supplier of business technology.",
+    "rights": "All rights reserved.",
+    "address": "Kabul, Afghanistan",
+    "phone": "+93 700 000 000",
+    "email": "info@samoontech.af"
+  },
+  "meta": {
+    "siteName": "Samoon Technology",
+    "siteDescription": "B2B supplier of printers, scanners, and POS systems in Afghanistan. Local stock, no MOQ, fast delivery."
+  }
+}

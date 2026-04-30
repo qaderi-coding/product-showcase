@@ -1,0 +1,109 @@
+[
+  {
+    "id": "1",
+    "slug": "thermal-receipt-printer-80mm",
+    "name": "Thermal Receipt Printer 80mm",
+    "category": "Printers",
+    "price": 85,
+    "currency": "USD",
+    "inStock": true,
+    "stockCount": 47,
+    "shortDescription": "High-speed 80mm thermal receipt printer for retail and hospitality POS systems.",
+    "introduction": "The Samoon 80mm Thermal Receipt Printer delivers fast, reliable printing for busy retail counters, restaurants, and service desks. With USB, Serial, and Ethernet connectivity, it integrates seamlessly with any POS software. All units are locally stocked in our Kabul warehouse — no waiting weeks for shipments from overseas.",
+    "images": [
+      "/product1/product1.3.jpeg",
+      "/product1/product1.4.jpeg",
+      "/product1/product1.1.jpeg",
+      "/product1/product1.2.jpeg",
+      "/product1/product1.5.jpeg",
+      "/product1/product1.6.jpeg",
+      "/product1/product1.7.jpeg",
+      "/product1/product1.8.jpeg"
+    ],
+    "specSheetImage": null,
+    "videoSrc": "/video.mp4",
+    "specifications": {
+      "MODEL": "FR-900 Horizontal Sealing Machine",
+  "Voltage Power": "220V/110V 50/60HZ 500W",
+  "Sealing Speed": "0-12m/min",
+  "Seal Width": "6-12mm",
+  "Seal Thickness": "0.02-0.8mm",
+  "Temperature Control Range": "0-300°C",
+  "Conveyor Load Weight": "5Kg",
+  "Machine Size": "800*400*305mm"
+    },
+    "tags": ["thermal", "receipt", "POS", "printer"]
+  },
+  {
+    "id": "2",
+    "slug": "2d-barcode-scanner-wireless",
+    "name": "2D Wireless Barcode Scanner",
+    "category": "Scanners",
+    "price": 55,
+    "currency": "USD",
+    "inStock": true,
+    "stockCount": 63,
+    "shortDescription": "Wireless 2D barcode scanner with 100m range, supports QR codes and all 1D/2D symbologies.",
+    "introduction": "The Samoon 2D Wireless Barcode Scanner gives your team the freedom to move around the warehouse or shop floor without cable clutter. It reads all major 1D and 2D barcodes including QR codes, Data Matrix, and PDF417. Available from local stock — order today and receive tomorrow.",
+    "images": [
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=800&q=80",
+      "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80",
+      "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=800&q=80"
+    ],
+    "specSheetImage": null,
+    "videoSrc": "/video.mp4",
+    "specifications": {
+      "Scan Engine": "2D CMOS Image Sensor",
+      "Symbologies": "All 1D, QR, Data Matrix, PDF417, Aztec",
+      "Wireless Range": "100 meters (open area)",
+      "Battery": "2600mAh Li-ion, 8h continuous use",
+      "Charging": "USB-C",
+      "Interface": "2.4GHz USB Dongle + Bluetooth 4.0",
+      "Scan Rate": "500 scans/second",
+      "Drop Resistance": "1.5m onto concrete",
+      "IP Rating": "IP52 (dust & splash proof)",
+      "Operating Temp": "-20°C to 50°C",
+      "Weight": "185g (with battery)",
+      "Compatibility": "Windows, macOS, Linux, Android, iOS"
+    },
+    "tags": ["barcode", "scanner", "wireless", "QR", "2D"]
+  },
+  {
+    "id": "3",
+    "slug": "all-in-one-pos-system-15inch",
+    "name": "All-in-One POS System 15\"",
+    "category": "POS Systems",
+    "price": 420,
+    "currency": "USD",
+    "inStock": false,
+    "stockCount": 0,
+    "shortDescription": "Complete all-in-one POS terminal with 15\" touchscreen, built-in printer, and customer display.",
+    "introduction": "The Samoon All-in-One POS System is a complete point-of-sale solution built for Afghan retail and hospitality businesses. The 15-inch capacitive touchscreen, integrated thermal printer, and secondary customer display eliminate cable mess and reduce setup time to under 30 minutes. No MOQ — buy one or a hundred units.",
+    "images": [
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=800&q=80",
+      "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80",
+      "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=800&q=80"
+    ],
+    "specSheetImage": null,
+    "videoSrc": "/video.mp4",
+    "specifications": {
+      "Screen": "15\" Capacitive Touchscreen, 1024×768",
+      "Processor": "Intel Celeron J4125, 2.0GHz",
+      "RAM": "4GB DDR4 (expandable to 8GB)",
+      "Storage": "64GB SSD",
+      "OS": "Windows 10 IoT / Linux",
+      "Built-in Printer": "80mm Thermal, 250mm/s",
+      "Customer Display": "2×20 VFD or 7\" LCD (optional)",
+      "Ports": "6× USB, 2× COM, 1× LAN, 1× HDMI",
+      "Cash Drawer Port": "RJ11",
+      "Power": "12V DC / 5A",
+      "Dimensions": "380 × 320 × 180 mm",
+      "Weight": "4.5 kg"
+    },
+    "tags": ["POS", "touchscreen", "all-in-one", "terminal"]
+  }
+]
